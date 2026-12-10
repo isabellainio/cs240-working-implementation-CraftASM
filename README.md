@@ -45,3 +45,8 @@ The test suite contains 16 tests covering arithmetic, wrapping, flags-related re
 - `examples/` — the three Module 14 example programs
 - `tests/test_craftasm.py` — automated tests
 - `PROGRESS_REPORT.md` — completion status, demonstration results, and deviations
+
+## Creators/Collaborators
+
+- Isabella Inio
+- Sophia Webb
