@@ -1,0 +1,12 @@
+LI r2, 3
+
+mine_loop:
+MINE r1, WOOD
+BEQ r1, r2, craft_item
+JMP mine_loop
+
+craft_item:
+CRAFT r3, PLANKS
+PRINT r1
+PRINT r3
+HALT

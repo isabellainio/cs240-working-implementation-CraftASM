@@ -1,0 +1,6 @@
+LD r1, [10]
+LD r2, [11]
+ADD r3, r1, r2
+ST r3, [12]
+PRINT r3
+HALT

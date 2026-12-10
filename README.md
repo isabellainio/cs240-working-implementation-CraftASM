@@ -45,7 +45,3 @@ The test suite contains 16 tests covering arithmetic, wrapping, flags-related re
 - `examples/` — the three Module 14 example programs
 - `tests/test_craftasm.py` — automated tests
 - `PROGRESS_REPORT.md` — completion status, demonstration results, and deviations
-
-## Sources and Collaboration
-
-The CraftASM language design is based on my Module 14 specification. The implementation was written as a custom Python assembler and interpreter. ChatGPT was used for debugging, test development, and documentation. No external code libraries or third-party packages were used.
