@@ -35,7 +35,6 @@ The test suite contains 16 tests covering arithmetic, wrapping, flags-related re
 
 1. Register and memory values are stored as unsigned 16-bit values and wrap modulo 65,536.
 2. A failed `CRAFT` writes `0` to its destination register and leaves inventory unchanged.
-3. The Part 1 recipe table refers to `COBBLESTONE` but does not list an item code, so the implementation assigns it internal item code 8. It can be used by preloading inventory in Python, though no `MINE COBBLESTONE` example is required.
 4. The world is treated as having an unlimited supply of mineable items. This makes the Part 1 mining examples deterministic.
 5. The assembler rejects writes to `r0`, matching the invalid-program requirements. The simulator also forces `r0` back to zero after each instruction.
 
