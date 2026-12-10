@@ -42,4 +42,4 @@ The implementation is sufficient for the proof of concept and assignment require
 
 ## Design decisions and deviations
 
-The specification names `COBBLESTONE` in the `STONE` recipe but omits it from the item-code table. The implementation gives it code 8 so the recipe remains representable. Mining is unlimited by default because the examples assume items can be mined without a finite world-state input. These decisions are documented in `README.md`.
+Mining is unlimited by default because the examples assume items can be mined without a finite world-state input. This decision is documented in `README.md`.
